@@ -6,6 +6,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Velanave/inkgrid/stargazers"><img alt="GitHub Stars" src="https://img.shields.io/github/stars/Velanave/inkgrid?style=flat&logo=github&color=4f46e5" /></a>
   <a href="https://gitee.com/galaxy_sailing/inkgrid/stargazers"><img alt="Gitee Stars" src="https://gitee.com/galaxy_sailing/inkgrid/badge/star.svg?theme=dark" /></a>
   <img alt="License" src="https://img.shields.io/badge/License-Apache--2.0%20(No--SaaS)-blue.svg" />
   <img alt="Go" src="https://img.shields.io/badge/Go-1.26+-00ADD8.svg" />
@@ -15,11 +16,12 @@
 </p>
 
 <p align="center">
-  <a href="https://galaxy_sailing.gitee.io/inkgrid/">🌐 官网与在线演示页（Gitee Pages）</a> ·
+  <a href="https://velanave.github.io/inkgrid/">🌐 官网（GitHub Pages）</a> ·
+  <a href="https://galaxy_sailing.gitee.io/inkgrid/">🇨🇳 国内镜像（Gitee Pages）</a> ·
   <a href="#界面实拍截图">🖼️ 界面截图</a> ·
   <a href="#30-秒快速启动">🚀 30 秒启动</a> ·
-  <a href="docs/">📚 架构设计文档</a> ·
-  <a href="./LICENSE">⚖️ 开源协议（禁止第三方 SaaS）</a>
+  <a href="docs/">📚 架构文档</a> ·
+  <a href="./LICENSE">⚖️ 协议（禁止第三方 SaaS）</a>
 </p>
 
 ---
@@ -96,7 +98,11 @@
 
 ### 方式 1：直接运行（仓库内置预构建前端，无需 Node.js）
 ```bash
-git clone https://gitee.com/galaxy_sailing/inkgrid.git
+# GitHub
+git clone https://github.com/Velanave/inkgrid.git
+# 或国内高速镜像 Gitee
+# git clone https://gitee.com/galaxy_sailing/inkgrid.git
+
 cd inkgrid
 go run ./cmd/inkgrid -addr :8080
 ```
