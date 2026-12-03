@@ -14,6 +14,36 @@
   <img alt="Templates" src="https://img.shields.io/badge/Templates-39%2B%20Industry%20Ready-F59E0B.svg" />
 </p>
 
+<p align="center">
+  <a href="https://galaxy_sailing.gitee.io/inkgrid/">🌐 官网与在线演示页（Gitee Pages）</a> ·
+  <a href="#界面实拍截图">🖼️ 界面截图</a> ·
+  <a href="#30-秒快速启动">🚀 30 秒启动</a> ·
+  <a href="docs/">📚 架构设计文档</a> ·
+  <a href="./LICENSE">⚖️ 开源协议（禁止第三方 SaaS）</a>
+</p>
+
+---
+
+## 界面实拍截图
+
+> 以下全部为墨格 InkGrid v0.1.0 本地运行实拍（1440×900 高清），点击可查看大图，也可在 [Gitee Pages 官网页面](docs/index.html) 交互式切换预览。
+
+### 1. 中国式复杂交叉报表实时矢量预览（斜线表头 + 父子格 + 条件高亮）
+![中国式复杂交叉报表实时矢量预览](docs/images/01-studio-preview.png)
+
+### 2. 毫米级单据套打设计器（组件树 + 镂空外框穿透点击 + 完整右键菜单）
+![毫米级单据套打设计器](docs/images/02-form-designer.png)
+
+### 3. 39+ 行业开源模板市场 & 多步工具调用 AI 报表智能体
+| 39+ 行业模板市场（10 大行业实时矢量缩略图） | AI 报表智能体（探库查数 + 建表 + PDF 沙箱校验） |
+| :---: | :---: |
+| ![39+ 行业模板市场](docs/images/03-marketplace.png) | ![AI 报表智能体](docs/images/04-ai-agent.png) |
+
+### 4. Excel / CSV 一键批量套打 PDF & 多租户云工作台
+| Excel 一键批量套打（3 页电子面单仅 29ms） | 多租户工作空间、API 密钥与毫秒级渲染审计 |
+| :---: | :---: |
+| ![Excel 一键批量套打](docs/images/05-excel-batch.png) | ![多租户云工作台](docs/images/06-saas-console.png) |
+
 ---
 
 ## 为什么做 墨格 InkGrid？
