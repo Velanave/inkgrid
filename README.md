@@ -1,6 +1,10 @@
 # 墨格 InkGrid
 
 <p align="center">
+  <strong>简体中文</strong> | <a href="README_EN.md">English</a>
+</p>
+
+<p align="center">
   <strong>新一代纯 Go 单二进制「中国式复杂报表 + 毫米级单据套打 + AI 智能体」开源引擎</strong><br/>
   <em>Single-Binary Chinese Complex Reporting, Millimeter-Precision Form Printing & AI Agent Engine (Zero Headless Chrome)</em>
 </p>
